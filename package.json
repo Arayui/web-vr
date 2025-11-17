@@ -1,0 +1,37 @@
+{
+  "name": "web-vr",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "@iconify-icons/mdi": "^1.2.48",
+    "@iconify/vue": "^4.1.2",
+    "@photo-sphere-viewer/core": "^5.10.1",
+    "@photo-sphere-viewer/equirectangular-tiles-adapter": "^5.10.1",
+    "@photo-sphere-viewer/map-plugin": "^5.10.1",
+    "@photo-sphere-viewer/markers-plugin": "^5.10.1",
+    "axios": "^1.7.7",
+    "element-plus": "^2.8.4",
+    "markdown-it": "^14.1.0",
+    "qs": "^6.13.0",
+    "unocss": "^0.63.4",
+    "vue": "^3.5.12"
+  },
+  "devDependencies": {
+    "@types/qs": "^6.9.16",
+    "@vitejs/plugin-vue": "^5.1.4",
+    "less": "^4.2.0",
+    "less-loader": "^12.2.0",
+    "typescript": "^5.5.3",
+    "unplugin-element-plus": "^0.8.0",
+    "vite": "^5.4.8",
+    "vite-plugin-fake-server": "^2.1.2",
+    "vue-tsc": "^2.1.6"
+  }
+}
