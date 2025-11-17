@@ -130,14 +130,16 @@ public下资源文件说明：
       以上配置建议搭配 `sphere.json` 中的内容进行理解。
 
 
-致谢：  
+## 致谢：  
 [Photo Sphere Viewer](https://photo-sphere-viewer.js.org/ "全景播放器")  
 [vite-plugin-fake-server](https://github.com/condorheroblog/vite-plugin-fake-server "接口模拟器")
 
 
-线上项目：  
+## 线上项目：  
 [网上展厅](https://www.xmda.gov.cn/dawh/wszt/3dzt/)
 
 
-License:  
-MIT
+## License:  
+[MIT](https://opensource.org/license/MIT)
+
+Copyright (c) 2024-present, Arayui
