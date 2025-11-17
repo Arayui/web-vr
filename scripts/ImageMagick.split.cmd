@@ -1,0 +1,1 @@
+magick.exe sphere.jpg -crop 512x512 -quality 95 -set filename:tile "%[fx:page.x/512]_%[fx:page.y/512]" tile_%[filename:tile].jpg
