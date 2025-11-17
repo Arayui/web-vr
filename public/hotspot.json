@@ -1,0 +1,59 @@
+{
+  "text": {
+    "url": "./hotspot/text.png",
+    "width": 48,
+    "height": 48,
+    "duration": 2000,
+    "direction": "V",
+    "frame": 24,
+    "alt": "点击查看描述",
+    "title": "查看文字详情"
+  },
+  "image": {
+    "url": "./hotspot/camera.png",
+    "width": 48,
+    "height": 48,
+    "duration": 1500,
+    "direction": "V",
+    "frame": 24,
+    "alt": "点击查看原图",
+    "title": "查看原图"
+  },
+  "scene": {
+    "url": "./hotspot/guide.png",
+    "width": 48,
+    "height": 48,
+    "duration": 1500,
+    "direction": "V",
+    "frame": 24,
+    "alt": "点击切换场景"
+  },
+  "video": {
+    "url": "./hotspot/video.png",
+    "width": 48,
+    "height": 48,
+    "duration": 1000,
+    "direction": "V",
+    "frame": 24,
+    "alt": "点击查看视频",
+    "title": "查看视频"
+  },
+  "rotate-r": {
+    "url": "./hotspot/turnRight.png",
+    "width": 48,
+    "height": 48,
+    "duration": 1000,
+    "direction": "V",
+    "frame": 24,
+    "alt": "点击切换场景"
+  },
+  "rotate-l": {
+    "url": "./hotspot/turnLeft.png",
+    "width": 48,
+    "height": 48,
+    "duration": 1000,
+    "direction": "V",
+    "frame": 24,
+    "alt": "点击切换场景"
+  }
+}
